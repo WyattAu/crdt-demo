@@ -33,3 +33,6 @@ strip = true
 [lints.clippy]
 unwrap_used = "warn"
 expect_used = "warn"
+
+[profile.test]
+overflow-checks = true
