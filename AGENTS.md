@@ -26,3 +26,15 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Contract, hard rules, known traps | `AGENTS.md` |
+| CRDT library implementation | `src/lib.rs` |
+| Server entry point | `src/main.rs` |
+| Convergence acceptance tests | `tests/convergence.rs` |
+| HTTP seam tests | `tests/http.rs` |
+| WebSocket seam tests | `tests/ws_seam.rs` |
+| Release history | `CHANGELOG.md` |
